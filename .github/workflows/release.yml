@@ -5,7 +5,7 @@ on:
     tags: ['v*']
   workflow_dispatch:
     inputs:
-      only_leg:
+      only_leg: 
         description: 'Build only one leg for cheap iteration (e.g. a windows-only fix). "all" = every leg, which is also the behavior on a tag push.'
         type: choice
         options: ['all', 'macos-arm64', 'macos-x86_64', 'linux', 'windows']
